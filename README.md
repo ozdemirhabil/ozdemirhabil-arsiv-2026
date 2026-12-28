@@ -1,9 +1,9 @@
 # ozdemirhabil.github.io — Kaynak Kodu ve Gizli Mesaj Arşivi (29 Aralık 2026)
 
-Bu arşiv, `https://github.io` adresinin **29 Aralık 2026** tarihindeki canlı sürümüne ait ham HTML kaynak kodunu ve sayfa içerisinde yer alan gizli yorum satırını (Easter egg) belgelemek amacıyla oluşturulmuştur.
+Bu arşiv, `https://github.com/ozdemirhabil/ozdemirhabil.github.io` adresinin **29 Aralık 2026** tarihindeki canlı sürümüne ait ham HTML kaynak kodunu ve sayfa içerisinde yer alan gizli yorum satırını (Easter egg) belgelemek amacıyla oluşturulmuştur.
 
 ## Bulgu Özeti
-* **Hedef URL:** `https://github.io`
+* **Hedef URL:** `https://github.com/ozdemirhabil/ozdemirhabil.github.io`
 * **Tespit Tarihi:** 29 Aralık 2026
 * **Görünür Durum:** Tamamen boş beyaz sayfa (`<body>` içeriği görsel olarak boş).
 * **Gizli Mesaj (HTML Yorumu):** `<!-- Mükemmelin sonu hiçliktir. -->`
